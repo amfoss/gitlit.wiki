@@ -1,4 +1,3 @@
-# METRICS: User Metrics
 On GitLit, each contributor(users) is rated on the basis of the following type of activity they perform on GitHub, and are given a score for each type and then summed to give an overall score for the user.
 
 1. **Creation** - Creation and maintenance of own repositories/projects
